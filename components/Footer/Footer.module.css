@@ -1,0 +1,50 @@
+.footer { background: var(--dark); padding: 72px 0 0; }
+
+.grid { display: grid; grid-template-columns: 340px 1fr; gap: 80px; padding-bottom: 60px; }
+
+.brand { display: flex; flex-direction: column; gap: 24px; }
+
+.block { display: flex; flex-direction: column; gap: 4px; }
+
+.label { font-size: var(--text-sm); font-weight: 600; color: rgba(255,255,255,0.45); margin-bottom: 2px; }
+
+.text { font-size: var(--text-sm); color: rgba(255,255,255,0.72); line-height: 1.6; }
+
+.link { font-size: var(--text-sm); color: rgba(255,255,255,0.72); line-height: 1.8; transition: color 0.15s; display: block; }
+.link:hover { color: #fff; }
+
+.socials { display: flex; gap: 10px; }
+
+.socialBtn {
+  width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center; transition: background 0.15s;
+}
+.socialBtn:hover { background: rgba(255,255,255,0.16); }
+
+.links { display: grid; grid-template-columns: auto auto; gap: 48px; align-content: start; justify-content: end; }
+
+.col { display: flex; flex-direction: column; gap: 16px; }
+
+.navLink { font-size: var(--text-reg); color: #fff; font-weight: 500; transition: color 0.15s; }
+.navLink:hover { color: #fff; }
+
+.bottom {
+  border-top: 1px solid rgba(255,255,255,0.08); padding: 24px 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+}
+
+.copy { font-size: var(--text-xs); color: rgba(255,255,255,0.4); }
+
+.bottomLinks { display: flex; gap: 24px; }
+.bottomLinks a { font-size: var(--text-xs); color: rgba(255,255,255,0.5); text-decoration: underline; text-underline-offset: 3px; transition: color 0.15s; }
+.bottomLinks a:hover { color: rgba(255,255,255,0.8); }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; gap: 40px; }
+  .links { grid-template-columns: 1fr 1fr; justify-content: start; }
+}
+@media (max-width: 600px) {
+  .bottom { flex-direction: column; align-items: flex-start; }
+  .copy { order: 2; }
+  .bottomLinks { order: 1; flex-direction: column; gap: 8px; }
+}

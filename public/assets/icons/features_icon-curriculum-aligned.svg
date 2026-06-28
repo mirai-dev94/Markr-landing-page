@@ -1,0 +1,33 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Markr — Curriculum Aligned</title>
+  <defs>
+    <linearGradient id="iconBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="iconGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="iconIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/><stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="iconAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="iconTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="iconSlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/><stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="20" fill="#FEF3C7"/>
+  <path d="M12 24 L12 62 Q40 58 40 62 Q40 58 68 62 L68 24 Q40 20 40 24 Q40 20 12 24 Z" fill="white" stroke="#FCD34D" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="40" y1="24" x2="40" y2="62" stroke="#FCD34D" stroke-width="1.5"/>
+  <line x1="18" y1="34" x2="36" y2="32" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="18" y1="40" x2="36" y2="38" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="18" y1="46" x2="36" y2="44" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="44" y1="32" x2="62" y2="34" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="44" y1="38" x2="62" y2="40" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="48" y="50" width="22" height="16" rx="8" fill="url(#iconAmber)"/>
+  <text x="59" y="61" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="white">v9</text>
+</svg>

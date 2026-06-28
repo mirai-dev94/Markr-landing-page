@@ -1,0 +1,44 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Markr — Safe &amp; Compliant</title>
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background tile -->
+  <rect width="80" height="80" rx="20" fill="#F1F5F9"/>
+
+  <!-- Shield body — simplified clean path -->
+  <path d="M40 10 L62 20 L62 42 Q62 60 40 70 Q18 60 18 42 L18 20 Z"
+        fill="url(#shieldGrad)"/>
+
+  <!-- Shield inner highlight -->
+  <path d="M40 16 L57 24 L57 42 Q57 56 40 64 Q23 56 23 42 L23 24 Z"
+        fill="#1E293B"/>
+
+  <!-- Lock body: white rounded rect -->
+  <rect x="31" y="42" width="18" height="14" rx="3.5" fill="white"/>
+
+  <!-- Lock shackle: arc above lock body -->
+  <path d="M34.5 42 L34.5 36 Q34.5 31 40 31 Q45.5 31 45.5 36 L45.5 42"
+        fill="none" stroke="white" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Keyhole dot -->
+  <circle cx="40" cy="49" r="2.5" fill="#1E293B"/>
+  <!-- Keyhole slot -->
+  <rect x="39" y="50" width="2" height="3" rx="1" fill="#1E293B"/>
+
+  <!-- SOC 2 badge (bottom right) -->
+  <rect x="46" y="60" width="27" height="15" rx="7.5" fill="url(#greenGrad)"/>
+  <text x="59.5" y="71" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif"
+        font-size="7" font-weight="700" fill="white">SOC 2</text>
+
+</svg>

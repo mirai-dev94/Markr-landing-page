@@ -1,0 +1,11 @@
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 48px 40px; }
+
+.card { display: flex; flex-direction: column; gap: 12px; }
+
+.icon { width: 52px; height: 52px; object-fit: contain; margin-bottom: 4px; }
+
+.cardTitle { font-family: var(--font-heading); font-size: 18px; font-weight: 700; line-height: 1.25; }
+.cardDesc  { font-size: var(--text-sm); color: var(--muted); line-height: 1.7; }
+
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2,1fr); gap: 36px 24px; } }
+@media (max-width: 560px)  { .grid { grid-template-columns: 1fr; text-align: center; } .icon { margin: 0 auto 4px; } }

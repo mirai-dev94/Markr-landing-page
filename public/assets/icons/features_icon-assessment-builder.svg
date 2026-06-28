@@ -1,0 +1,30 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Markr — Assessment Builder</title>
+  <defs>
+    <linearGradient id="iconBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="iconGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="iconIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/><stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="iconAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="iconTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="iconSlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/><stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="20" fill="#EDE9FE"/>
+  <rect x="18" y="12" width="38" height="48" rx="4" fill="white" stroke="#C4B5FD" stroke-width="1.5"/>
+  <line x1="26" y1="26" x2="48" y2="26" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="34" x2="48" y2="34" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="42" x2="40" y2="42" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/>
+  <rect x="46" y="46" width="10" height="24" rx="2" transform="rotate(-45 56 58)" fill="url(#iconIndigo)"/>
+  <path d="M38 68 L42 72 L36 74 Z" fill="#F59E0B"/>
+</svg>

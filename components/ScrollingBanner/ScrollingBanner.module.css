@@ -1,0 +1,18 @@
+.banner { background: var(--blue); overflow: hidden; padding: 18px 0; white-space: nowrap; }
+.track { display: inline-flex; animation: marquee 30s linear infinite; }
+.track:hover { animation-play-state: paused; }
+.item {
+  display: inline-block;
+  font-size: var(--text-reg);
+  font-weight: 700;
+  color: var(--white);
+  padding: 0 40px;
+}
+.item::after {
+  content: '·';
+  position: absolute;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}

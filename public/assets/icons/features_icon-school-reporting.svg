@@ -1,0 +1,21 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Markr — School Reporting</title>
+  <defs>
+    <linearGradient id="iconTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="80" height="80" rx="20" fill="#E0F2FE"/>
+  <!-- Base line -->
+  <line x1="12" y1="62" x2="68" y2="62" stroke="#BAE6FD" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Bar 1 (short) -->
+  <rect x="14" y="48" width="12" height="14" rx="3" fill="#BAE6FD"/>
+  <!-- Bar 2 (medium) -->
+  <rect x="30" y="36" width="12" height="26" rx="3" fill="#38BDF8"/>
+  <!-- Bar 3 (tall) -->
+  <rect x="46" y="22" width="12" height="40" rx="3" fill="url(#iconTeal)"/>
+  <!-- Upward arrow (fully inside bounds) -->
+  <polyline points="62,44 62,20 56,26" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="62,20 68,26" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
